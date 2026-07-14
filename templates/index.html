@@ -1,0 +1,51 @@
+<style>
+body{
+    background-image: url('static\\fg1.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* container to move form to left */
+.container{
+    display: flex;
+    justify-content: flex-start;  /* pushes content to left */
+    align-items: center;
+    height: 100vh;
+    padding-left: 120px;           /* space from left edge */
+}
+
+.fs{
+    background-color: lightblue;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#div1{
+    font-size: large;
+}
+</style>
+
+<body>
+<div class="container">
+    <fieldset class="fs">
+        <form action="/authenticate" method="post" enctype="multipart/form-data">
+            <h1>Authenticate User</h1>
+
+            <div id="div1">
+                <label>User ID</label><br>
+                <input type="text" name="user_id">
+
+                <br><br>
+
+                <label>Upload fingerprint</label><br><br>
+                <input type="file" name="file">
+
+                <br><br>
+
+                <h2><center><button type="submit">Authenticate</button></center></h2>
+            </div>
+        </form>
+    </fieldset>
+</div>
+</body>

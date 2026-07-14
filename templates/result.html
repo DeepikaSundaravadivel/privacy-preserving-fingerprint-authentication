@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body{
+    background-image: url("{{ url_for('static', filename='result.jpg') }}");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin: 0;
+}
+
+/* center everything */
+.container{
+    display: flex;
+    justify-content: center;   /* horizontal center */
+    align-items: center;       /* vertical center */
+    height: 100vh;
+}
+
+/* box styling */
+.box{
+    background-color: rgba(255, 255, 255, 0.8); /* slight transparent */
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="box">
+        <h1>Authentication Result</h1>
+
+        {% if result %}
+            <h2 style="color:green;">Access Granted</h2>
+        {% else %}
+            <h2 style="color:red;">Access Denied</h2>
+        {% endif %}
+
+        <br>
+
+        <a href="/">Back</a>
+    </div>
+</div>
+
+</body>
+</html>
