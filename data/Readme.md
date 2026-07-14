@@ -58,7 +58,7 @@ https://bias.csr.unibo.it/fvc2002/
 Place the dataset in:
 
 ```
-data/FVC2002/DB1/
+data/FVC2002/
 ```
 
 ## Installation
